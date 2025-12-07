@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Cormorant", serif;
+  background: linear-gradient(to bottom, #f3d4ff, #e0c9ff, #d6b6ff);
+  overflow-x: hidden;
+}
+
+/* --- BAGIAN JUMPSCARE --- */
+.jumpscare {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 60px;
+}
+
+.jumpscare img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.3);
+  animation: pop 0.5s ease-out;
+}
+
+/* animasi muncul BOOM */
+@keyframes pop {
+  0% { transform: scale(0.2); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* --- BAGIAN SPOTIFY --- */
+.spotify-section {
+  margin-top: 80px;
+  text-align: center;
+  padding: 20px;
+}
+
+.spotify-section h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #5a2c7d;
+}
+
+.ig-link {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #7a3fbf;
+  font-weight: 600;
+  justify-content: center;
+}
